@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000620-C494-UlamSequenceGapsAreEventuallyPeriodic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "557feba2ecc7e8bcc54b7f56b065e593e68294bebb1ff9eff2114bd564db7a5a",
+      "source": {
+        "revision": "8ce4981c73a1664e6418735d176960ebe6cff1f1",
+        "path": "README.md",
+        "sha256": "9537f4a15895b02e572b9f01db18eabeb4b4d56daea145f1002ecdf6e7d9ccbf",
+        "authors": [
+          "Stanisław Ulam"
+        ],
+        "locator": "Printed page 53 (PDF page 49), paragraph beginning “Ulam has raised the following problem”, the question about eventually periodic consecutive differences.",
+        "prior_credit": "Stanisław Ulam posed this question. Paul Erdős and Ronald L. Graham recorded it in 1980. The Formal Conjectures Authors recorded a Lean statement of this subquestion."
+      },
+      "reading": {
+        "en": {
+          "statement": "Are the consecutive gaps $d_n=a_{n+1}-a_n$ eventually periodic? Equivalently, do there exist integers $N\\ge 1$ and $p\\ge 1$ such that $d_{n+p}=d_n$ for every $n\\ge N$?",
+          "title": "Eventual periodicity of gaps in the Ulam sequence",
+          "value": "This target asks whether one positive period works for every consecutive gap beyond a single cutoff in the greedy sequence."
+        },
+        "zh": {
+          "statement": "相邻项之差 $d_n=a_{n+1}-a_n$ 最终会呈周期性吗？也就是说，是否存在整数 $N\\ge 1$ 和 $p\\ge 1$，使得对每个 $n\\ge N$ 都有 $d_{n+p}=d_n$？",
+          "title": "乌拉姆序列相邻项之差的最终周期性",
+          "value": "这个目标要求判断是否存在一个正周期，使这条贪心序列越过某个起点后的每个相邻项之差都按该周期重复。"
+        }
+      }
+    }
+  }
 }
